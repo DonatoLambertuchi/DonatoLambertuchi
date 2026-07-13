@@ -1,164 +1,93 @@
 <!-- ========================= -->
-<!--        HERO SECTION       -->
+<!--        ULTRA HERO         -->
 <!-- ========================= -->
 
-<h1 align="center">
-⚡ TU NOMBRE ⚡
-</h1>
+<div align="center">
 
-<p align="center">
-<b>Full Stack Developer</b> • Backend Lover • Open Source • AI • Cloud
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00F5FF,25:00BFFF,50:7B00FF,75:FF00FF,100:FF512F&text=⚡%20WELCOME%20TO%20MY%20DIGITAL%20WORLD%20⚡&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+Amazing+Software.;Clean+Architecture.;Scalable+Applications.;Always+Learning+Something+New." />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=🚀+FULL+STACK+DEVELOPER;⚡+BUILDING+COOL+THINGS+EVERY+DAY;🔥+CLEAN+CODE+%7C+HIGH+PERFORMANCE;🤖+AI+%7C+CLOUD+%7C+OPEN+SOURCE"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=blueviolet"/>
+
+<img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&color=00F5FF"/>
+
+<img src="https://img.shields.io/github/stars/TU_USUARIO?affiliations=OWNER&style=for-the-badge&color=FFD700"/>
+
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-7B00FF?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/STATUS-AVAILABLE%20FOR%20PROJECTS-00FF99?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/COFFEE-INFINITE-brown?style=for-the-badge"/>
 
 ---
 
-# 「 ABOUT ME 」
+# ⚡ 「 INITIALIZING DEVELOPER PROFILE... 」
 
-```ts
-const developer = {
-    name: "Tu Nombre",
-    country: "Argentina 🇦🇷",
-    role: "Full Stack Developer",
+```text
+██████╗  ███████╗ ██╗   ██╗
+██╔══██╗ ██╔════╝ ██║   ██║
+██║  ██║ █████╗   ██║   ██║
+██║  ██║ ██╔══╝   ╚██╗ ██╔╝
+██████╔╝ ███████╗  ╚████╔╝
+╚═════╝  ╚══════╝   ╚═══╝
 
-    languages: [
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "Java"
-    ],
+✔ Loading Skills...
+████████████████████ 100%
 
-    backend: [
-        "Node.js",
-        "NestJS",
-        "Express"
-    ],
+✔ Loading Creativity...
+████████████████████ 100%
 
-    frontend: [
-        "React",
-        "Next.js",
-        "TailwindCSS"
-    ],
+✔ Loading Coffee...
+████████████████████ 999%
 
-    databases: [
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL"
-    ],
-
-    cloud: [
-        "Docker",
-        "AWS",
-        "Linux"
-    ],
-
-    mindset: "Write code that people enjoy maintaining."
-}
+✔ Ready.
 ```
 
 ---
 
-# 「 TECH STACK 」
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,next,nodejs,nestjs,ts,js,python,java,docker,postgres,mongodb,mysql,linux,aws,git,vscode&perline=8"/>
-
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7"/>
 
 ---
 
-# 「 GITHUB STATS 」
+### 🚀 CURRENT SYSTEM STATUS
 
-<p align="center">
+```yaml
+Developer:
+  Name: Tu Nombre
+  Level: Senior Mindset
+  Status: ONLINE
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+Mission:
+  - Build awesome software
+  - Learn every day
+  - Ship quality code
+  - Never stop improving
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+Location:
+  Planet Earth 🌍
 
-</p>
+Power Level:
+  ████████████████████ 100%
 
----
+Energy:
+  ⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡
 
-# 「 CONTRIBUTION STREAK 」
+Coffee:
+  ☕ ☕ ☕ ☕ ☕ ☕ ☕
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 「 ACTIVITY GRAPH 」
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 「 TROPHIES 」
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=algolia&column=4&margin-w=20"/>
-
-</p>
+Bug Counter:
+  0 (hopefully 😂)
+```
 
 ---
 
-# 「 FEATURED PROJECTS 」
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=TU_SPOTIFY_ID&cover_image=true&theme=novatorem"/>
 
-<div align="center">
+---
 
-| 🚀 Proyecto | ⭐ Descripción | 💻 Stack |
-|:-----------:|:-------------|:--------|
-| Project One | Plataforma Full Stack | React • NestJS • PostgreSQL |
-| Project Two | Sistema con IA | Python • OpenAI |
-| Project Three | API Escalable | Docker • Node.js |
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
-
----
-
-# 「 CURRENT GOALS 」
-
-- ⚡ Crear software escalable
-- 🧠 Dominar Arquitectura de Software
-- ☁️ Especializarme en Cloud
-- 🤖 Integrar Inteligencia Artificial
-- 🚀 Contribuir a Open Source
-
----
-
-# 「 CONNECT WITH ME 」
-
-<p align="center">
-
-<a href="https://linkedin.com/in/TU_USUARIO">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/TU_USUARIO">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="mailto:TU_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7F00FF&height=120&section=footer"/>
-
-</p>
