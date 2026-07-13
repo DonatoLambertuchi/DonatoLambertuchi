@@ -25,12 +25,8 @@
 <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=000"/>
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git"/>
 <img src="https://img.shields.io/badge/VSCODE-007ACC?style=for-the-badge&logo=visualstudiocode"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true"/>
-
 </div>
 
----
 
 # 👨‍💻 About Me
 
