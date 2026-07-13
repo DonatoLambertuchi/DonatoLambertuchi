@@ -1,93 +1,155 @@
-<!-- ========================= -->
-<!--        ULTRA HERO         -->
-<!-- ========================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00F5FF,25:00BFFF,50:7B00FF,75:FF00FF,100:FF512F&text=⚡%20WELCOME%20TO%20MY%20DIGITAL%20WORLD%20⚡&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&text=WELCOME%20TO%20MY%20PROFILE&fontSize=55&fontAlignY=40&animation=twinkling&fontColor=ffffff&color=0:00F5FF,20:0077FF,40:6A00FF,60:FF00C8,80:FF006A,100:FF8A00"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=🚀+FULL+STACK+DEVELOPER;⚡+BUILDING+COOL+THINGS+EVERY+DAY;🔥+CLEAN+CODE+%7C+HIGH+PERFORMANCE;🤖+AI+%7C+CLOUD+%7C+OPEN+SOURCE"/>
+# ⚡ DONATO LAMBERTUCHI ⚡
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=900&size=28&duration=1800&pause=700&color=00F7FF&center=true&vCenter=true&width=900&lines=💻+Full+Stack+Developer;🚀+Building+Scalable+Applications;⚡+Clean+Code+%7C+High+Performance;🤖+Artificial+Intelligence+Enthusiast;🌎+Always+Learning+Something+New"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=blueviolet"/>
+<img src="https://img.shields.io/badge/FULLSTACK-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=000"/>
+<img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=next.js"/>
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs"/>
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql"/>
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws"/>
+<img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=000"/>
+<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/VSCODE-007ACC?style=for-the-badge&logo=visualstudiocode"/>
 
-<img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&color=00F5FF"/>
+<br><br>
 
-<img src="https://img.shields.io/github/stars/TU_USUARIO?affiliations=OWNER&style=for-the-badge&color=FFD700"/>
+<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=radical&no-frame=true&no-bg=true&row=1&column=7"/>
 
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-7B00FF?style=for-the-badge"/>
+<br>
 
-<img src="https://img.shields.io/badge/STATUS-AVAILABLE%20FOR%20PROJECTS-00FF99?style=for-the-badge"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
 
-<img src="https://img.shields.io/badge/COFFEE-INFINITE-brown?style=for-the-badge"/>
+<img height="180em" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
+
+<br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true"/>
+
+</div>
 
 ---
 
-# ⚡ 「 INITIALIZING DEVELOPER PROFILE... 」
+# 👨‍💻 About Me
 
-```text
-██████╗  ███████╗ ██╗   ██╗
-██╔══██╗ ██╔════╝ ██║   ██║
-██║  ██║ █████╗   ██║   ██║
-██║  ██║ ██╔══╝   ╚██╗ ██╔╝
-██████╔╝ ███████╗  ╚████╔╝
-╚═════╝  ╚══════╝   ╚═══╝
+```typescript
+const donato = {
+  name: "Donato Lambertuchi",
 
-✔ Loading Skills...
-████████████████████ 100%
+  role: "Full Stack Developer",
 
-✔ Loading Creativity...
-████████████████████ 100%
+  languages: [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "Java"
+  ],
 
-✔ Loading Coffee...
-████████████████████ 999%
+  frontend: [
+    "React",
+    "Next.js",
+    "TailwindCSS"
+  ],
 
-✔ Ready.
+  backend: [
+    "Node.js",
+    "NestJS",
+    "Express"
+  ],
+
+  databases: [
+    "PostgreSQL",
+    "MongoDB",
+    "MySQL"
+  ],
+
+  tools: [
+    "Docker",
+    "Git",
+    "Linux",
+    "AWS"
+  ],
+
+  currentlyLearning: [
+    "System Design",
+    "Cloud",
+    "Artificial Intelligence"
+  ],
+
+  motto: "Code. Learn. Improve."
+};
 ```
 
 ---
 
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+# 🚀 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react,next,nodejs,nestjs,ts,js,python,java,postgres,mongodb,mysql,docker,aws,git,linux,vscode&perline=8"/>
+
+</p>
 
 ---
 
-### 🚀 CURRENT SYSTEM STATUS
+# 📊 GitHub Stats
 
-```yaml
-Developer:
-  Name: Tu Nombre
-  Level: Senior Mindset
-  Status: ONLINE
+<p align="center">
 
-Mission:
-  - Build awesome software
-  - Learn every day
-  - Ship quality code
-  - Never stop improving
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
 
-Location:
-  Planet Earth 🌍
-
-Power Level:
-  ████████████████████ 100%
-
-Energy:
-  ⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡
-
-Coffee:
-  ☕ ☕ ☕ ☕ ☕ ☕ ☕
-
-Bug Counter:
-  0 (hopefully 😂)
-```
+</p>
 
 ---
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=TU_SPOTIFY_ID&cover_image=true&theme=novatorem"/>
+# 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| 🚀 Project One | Full Stack Platform | React · Node.js · PostgreSQL |
+| 🤖 Project Two | AI Application | Python · OpenAI |
+| ⚡ Project Three | REST API | NestJS · Docker |
 
 ---
+
+<p align="center">
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
+</p>
+
+---
+
+<div align="center">
+
+## 🌎 Connect With Me
+
+<a href="https://github.com/TU_USUARIO">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/TU_USUARIO">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:TU_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:00F5FF,20:0077FF,40:6A00FF,60:FF00C8,80:FF006A,100:FF8A00"/>
