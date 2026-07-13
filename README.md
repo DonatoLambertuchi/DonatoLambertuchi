@@ -26,18 +26,6 @@
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git"/>
 <img src="https://img.shields.io/badge/VSCODE-007ACC?style=for-the-badge&logo=visualstudiocode"/>
 
-<br><br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=radical&no-frame=true&no-bg=true&row=1&column=7"/>
-
-<br>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
-
-<br>
-
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true"/>
 
 </div>
