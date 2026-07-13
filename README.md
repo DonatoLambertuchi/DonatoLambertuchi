@@ -1,84 +1,89 @@
+<!-- ========================= -->
+<!--        HERO SECTION       -->
+<!-- ========================= -->
 
-<h1 align="center">¡Hola! 👋 Soy Tu Nombre</h1>
-
-<h3 align="center">
-💻 Full Stack Developer | 🚀 Apasionado por crear software de calidad
-</h3>
+<h1 align="center">
+⚡ TU NOMBRE ⚡
+</h1>
 
 <p align="center">
-<a href="https://linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/></a>
-<a href="https://tuportfolio.com"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel"/></a>
-<a href="mailto:tu@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/></a>
+<b>Full Stack Developer</b> • Backend Lover • Open Source • AI • Cloud
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+Amazing+Software.;Clean+Architecture.;Scalable+Applications.;Always+Learning+Something+New." />
 </p>
 
 ---
 
-## 🚀 Sobre mí
+# 「 ABOUT ME 」
 
-Soy desarrollador de software enfocado en construir aplicaciones rápidas, escalables y mantenibles.
+```ts
+const developer = {
+    name: "Tu Nombre",
+    country: "Argentina 🇦🇷",
+    role: "Full Stack Developer",
 
-Me gusta resolver problemas complejos, aprender nuevas tecnologías y desarrollar proyectos que generen impacto real.
+    languages: [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java"
+    ],
 
-### Actualmente
+    backend: [
+        "Node.js",
+        "NestJS",
+        "Express"
+    ],
 
-- 🔭 Trabajando en proyectos Full Stack
-- 🌱 Aprendiendo Arquitectura de Software y Cloud
-- ⚡ Interesado en IA, Backend y Sistemas Distribuidos
-- 🎯 Objetivo: construir productos de nivel profesional
+    frontend: [
+        "React",
+        "Next.js",
+        "TailwindCSS"
+    ],
 
----
+    databases: [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL"
+    ],
 
-# 💻 Stack Tecnológico
+    cloud: [
+        "Docker",
+        "AWS",
+        "Linux"
+    ],
 
-### Lenguajes
-
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-
-### Frontend
-
-![React](https://skillicons.dev/icons?i=react)
-![NextJS](https://skillicons.dev/icons?i=nextjs)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Tailwind](https://skillicons.dev/icons?i=tailwind)
-
-### Backend
-
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![NestJS](https://skillicons.dev/icons?i=nestjs)
-
-### Bases de Datos
-
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-
-### DevOps
-
-![Docker](https://skillicons.dev/icons?i=docker)
-![Git](https://skillicons.dev/icons?i=git)
-![Linux](https://skillicons.dev/icons?i=linux)
-![AWS](https://skillicons.dev/icons?i=aws)
+    mindset: "Write code that people enjoy maintaining."
+}
+```
 
 ---
 
-# 📊 Estadísticas
+# 「 TECH STACK 」
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=react,next,nodejs,nestjs,ts,js,python,java,docker,postgres,mongodb,mysql,linux,aws,git,vscode&perline=8"/>
 
 </p>
 
 ---
 
-# 🔥 Racha de contribuciones
+# 「 GITHUB STATS 」
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 「 CONTRIBUTION STREAK 」
 
 <p align="center">
 
@@ -88,17 +93,7 @@ Me gusta resolver problemas complejos, aprender nuevas tecnologías y desarrolla
 
 ---
 
-# 🏆 Trofeos
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
-
-</p>
-
----
-
-# 📈 Actividad
+# 「 ACTIVITY GRAPH 」
 
 <p align="center">
 
@@ -108,40 +103,62 @@ Me gusta resolver problemas complejos, aprender nuevas tecnologías y desarrolla
 
 ---
 
-# 🚀 Proyectos Destacados
+# 「 TROPHIES 」
 
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| 🚀 Proyecto 1 | Plataforma web moderna | React · Node.js · PostgreSQL |
-| 🤖 Proyecto 2 | Aplicación con IA | Python · OpenAI |
-| 📱 Proyecto 3 | API REST escalable | NestJS · Docker |
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=algolia&column=4&margin-w=20"/>
+
+</p>
 
 ---
 
-# 🎯 Filosofía
+# 「 FEATURED PROJECTS 」
 
-> "El código limpio, la arquitectura sólida y el aprendizaje continuo generan mejores productos."
+<div align="center">
+
+| 🚀 Proyecto | ⭐ Descripción | 💻 Stack |
+|:-----------:|:-------------|:--------|
+| Project One | Plataforma Full Stack | React • NestJS • PostgreSQL |
+| Project Two | Sistema con IA | Python • OpenAI |
+| Project Three | API Escalable | Docker • Node.js |
+
+</div>
+
+---
+
+# 「 CURRENT GOALS 」
+
+- ⚡ Crear software escalable
+- 🧠 Dominar Arquitectura de Software
+- ☁️ Especializarme en Cloud
+- 🤖 Integrar Inteligencia Artificial
+- 🚀 Contribuir a Open Source
+
+---
+
+# 「 CONNECT WITH ME 」
+
+<p align="center">
+
+<a href="https://linkedin.com/in/TU_USUARIO">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/TU_USUARIO">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:TU_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
 
 ---
 
 <p align="center">
 
-### Gracias por visitar mi perfil ⭐
-
-Si alguno de mis proyectos te resulta útil, no olvides dejar una ⭐.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7F00FF&height=120&section=footer"/>
 
 </p>
-<!--
-**DonatoLambertuchi/DonatoLambertuchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
