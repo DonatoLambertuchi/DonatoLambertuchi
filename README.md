@@ -91,7 +91,7 @@ const donato = {
 <p align="center">
 
 <img src="https://skillicons.dev/icons?i=react,next,nodejs,nestjs,ts,js,python,java,postgres,mongodb,mysql,docker,aws,git,linux,vscode&perline=8"/>
-
+ ma abrime estoy afuera
 </p>
 
 
